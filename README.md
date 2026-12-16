@@ -183,3 +183,7 @@ AI was utilized to accelerate dashboard implementation and visualization develop
 ## Author
 
 Data Analytics Portfolio Project developed to demonstrate analytical thinking, statistical analysis, business intelligence reporting, dashboard development, and AI-assisted solution delivery.
+
+---
+
+© 2026 Zar Chi Thinn. Please do not present this work as your own.
